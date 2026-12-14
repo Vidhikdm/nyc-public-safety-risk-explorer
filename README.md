@@ -51,7 +51,7 @@ The model has the lowest RMSE, and it finds the busiest cells better than both b
 
 ```
 config.py                 folders, dataset ids, grid size, date ranges
-notebooks/                01 to 05, executed, with outputs
+notebooks/                five notebooks, executed, with outputs
 outputs/demo_map.html     interactive map (open in a browser)
 outputs/metrics.json      all figures used in the report
 outputs/figures/          saved plots
@@ -63,7 +63,7 @@ requirements.txt
 
 The notebooks were run on Google Colab (2 CPU cores, 12 GB memory, Spark 4.0.5, local mode).
 
-1. Upload the project folder to Colab or Google Drive and open the notebooks in the order 01 to 05.
+1. Upload the project folder to Colab or Google Drive and open the notebooks in the order listed under Method.
 2. Run every cell. Notebook 1 downloads the data (about 1 GB of csv files); the following notebooks read from the folders defined in `config.py`.
 3. Notebook 4 takes about 30 minutes on this machine. The other notebooks take a few minutes each.
 4. Open `outputs/demo_map.html` in a browser. The map loads the Leaflet library and the base map from the internet.
