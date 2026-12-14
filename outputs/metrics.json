@@ -1,0 +1,327 @@
+{
+  "chosen_target": "gap",
+  "chosen_depth": 6,
+  "trials": [
+    {
+      "target": "n",
+      "depth": 4,
+      "valid_mae": 0.35008556228592463,
+      "valid_rmse": 0.6441373263111122,
+      "minutes": 8.5
+    },
+    {
+      "target": "gap",
+      "depth": 4,
+      "valid_mae": 0.3497091112589491,
+      "valid_rmse": 0.6399003751384372,
+      "minutes": 8.3
+    },
+    {
+      "target": "gap",
+      "depth": 6,
+      "valid_mae": 0.34904811310026124,
+      "valid_rmse": 0.6447679495646575,
+      "minutes": 10.9
+    }
+  ],
+  "results": {
+    "validation_2025": {
+      "seasonal_baseline": {
+        "mae": 0.3771299855335836,
+        "rmse": 0.8453839570720654,
+        "actual_total": 416993,
+        "predicted_total": 407778.5
+      },
+      "last4_baseline": {
+        "mae": 0.34515629109777385,
+        "rmse": 0.684172674703109,
+        "actual_total": 416993,
+        "predicted_total": 417916.5
+      },
+      "model": {
+        "mae": 0.34904811310026124,
+        "rmse": 0.6447679495646575,
+        "actual_total": 416993,
+        "predicted_total": 428724.54824077716
+      }
+    },
+    "test_2026": {
+      "seasonal_baseline": {
+        "mae": 0.37134394990429137,
+        "rmse": 0.8268881410194596,
+        "actual_total": 295771,
+        "predicted_total": 307768.5
+      },
+      "last4_baseline": {
+        "mae": 0.3369829074161936,
+        "rmse": 0.6739894627418014,
+        "actual_total": 295771,
+        "predicted_total": 294839.0
+      },
+      "model": {
+        "mae": 0.34378811277612614,
+        "rmse": 0.6379726461539612,
+        "actual_total": 295771,
+        "predicted_total": 309760.2494443854
+      }
+    }
+  },
+  "gain_vs_best_baseline_pct": -2.0194511977213545,
+  "breakdowns": {
+    "sex_group": [
+      {
+        "sex_group": "F",
+        "rows": 455316,
+        "mean_n": 0.221,
+        "mae_seasonal": 0.3223,
+        "mae_last4": 0.3053,
+        "mae_model": 0.3114,
+        "pred_over_actual": 1.049
+      },
+      {
+        "sex_group": "M",
+        "rows": 431604,
+        "mean_n": 0.2,
+        "mae_seasonal": 0.2995,
+        "mae_last4": 0.2821,
+        "mae_model": 0.2914,
+        "pred_over_actual": 1.064
+      },
+      {
+        "sex_group": "OTHER",
+        "rows": 91048,
+        "mean_n": 1.192,
+        "mae_seasonal": 0.957,
+        "mae_last4": 0.7556,
+        "mae_model": 0.7544,
+        "pred_over_actual": 1.032
+      }
+    ],
+    "age_bucket": [
+      {
+        "age_bucket": "18-24",
+        "rows": 220742,
+        "mean_n": 0.101,
+        "mae_seasonal": 0.1772,
+        "mae_last4": 0.1705,
+        "mae_model": 0.1793,
+        "pred_over_actual": 1.086
+      },
+      {
+        "age_bucket": "25-44",
+        "rows": 252472,
+        "mean_n": 0.382,
+        "mae_seasonal": 0.5069,
+        "mae_last4": 0.4762,
+        "mae_model": 0.4758,
+        "pred_over_actual": 1.033
+      },
+      {
+        "age_bucket": "45+",
+        "rows": 245708,
+        "mean_n": 0.238,
+        "mae_seasonal": 0.3638,
+        "mae_last4": 0.347,
+        "mae_model": 0.355,
+        "pred_over_actual": 1.042
+      },
+      {
+        "age_bucket": "<18",
+        "rows": 99104,
+        "mean_n": 0.077,
+        "mae_seasonal": 0.1411,
+        "mae_last4": 0.1296,
+        "mae_model": 0.1433,
+        "pred_over_actual": 1.187
+      },
+      {
+        "age_bucket": "UNKNOWN",
+        "rows": 159942,
+        "mean_n": 0.695,
+        "mae_seasonal": 0.5795,
+        "mae_last4": 0.4603,
+        "mae_model": 0.4694,
+        "pred_over_actual": 1.045
+      }
+    ],
+    "offense_group": [
+      {
+        "offense_group": "HARASSMENT",
+        "rows": 214358,
+        "mean_n": 0.199,
+        "mae_seasonal": 0.2921,
+        "mae_last4": 0.2801,
+        "mae_model": 0.2881,
+        "pred_over_actual": 1.053
+      },
+      {
+        "offense_group": "OTHER",
+        "rows": 240958,
+        "mean_n": 0.379,
+        "mae_seasonal": 0.3972,
+        "mae_last4": 0.3519,
+        "mae_model": 0.3605,
+        "pred_over_actual": 1.043
+      },
+      {
+        "offense_group": "SEXUAL",
+        "rows": 23218,
+        "mean_n": 0.308,
+        "mae_seasonal": 0.4065,
+        "mae_last4": 0.3752,
+        "mae_model": 0.3757,
+        "pred_over_actual": 1.073
+      },
+      {
+        "offense_group": "THEFT_BURGLARY",
+        "rows": 232180,
+        "mean_n": 0.425,
+        "mae_seasonal": 0.4888,
+        "mae_last4": 0.4248,
+        "mae_model": 0.4319,
+        "pred_over_actual": 1.059
+      },
+      {
+        "offense_group": "VIOLENT",
+        "rows": 267254,
+        "mean_n": 0.21,
+        "mae_seasonal": 0.3065,
+        "mae_last4": 0.2896,
+        "mae_model": 0.294,
+        "pred_over_actual": 1.026
+      }
+    ],
+    "borough": [
+      {
+        "borough": "BRONX",
+        "rows": 239856,
+        "mean_n": 0.322,
+        "mae_seasonal": 0.3974,
+        "mae_last4": 0.3677,
+        "mae_model": 0.3703,
+        "pred_over_actual": 1.032
+      },
+      {
+        "borough": "BROOKLYN",
+        "rows": 336604,
+        "mean_n": 0.258,
+        "mae_seasonal": 0.3343,
+        "mae_last4": 0.307,
+        "mae_model": 0.3156,
+        "pred_over_actual": 1.051
+      },
+      {
+        "borough": "MANHATTAN",
+        "rows": 228722,
+        "mean_n": 0.388,
+        "mae_seasonal": 0.4266,
+        "mae_last4": 0.3797,
+        "mae_model": 0.386,
+        "pred_over_actual": 1.044
+      },
+      {
+        "borough": "QUEENS",
+        "rows": 151734,
+        "mean_n": 0.259,
+        "mae_seasonal": 0.3424,
+        "mae_last4": 0.3043,
+        "mae_model": 0.3131,
+        "pred_over_actual": 1.065
+      },
+      {
+        "borough": "STATEN ISLAND",
+        "rows": 21052,
+        "mean_n": 0.185,
+        "mae_seasonal": 0.2756,
+        "mae_last4": 0.2377,
+        "mae_model": 0.2557,
+        "pred_over_actual": 1.155
+      }
+    ]
+  },
+  "top_k": [
+    {
+      "subset": "all complaints",
+      "k": 50,
+      "seasonal": 0.579,
+      "last4": 0.686,
+      "model": 0.697,
+      "random": 0.062
+    },
+    {
+      "subset": "all complaints",
+      "k": 100,
+      "seasonal": 0.584,
+      "last4": 0.673,
+      "model": 0.691,
+      "random": 0.125
+    },
+    {
+      "subset": "victim recorded as female",
+      "k": 50,
+      "seasonal": 0.33,
+      "last4": 0.404,
+      "model": 0.449,
+      "random": 0.062
+    },
+    {
+      "subset": "victim recorded as female",
+      "k": 100,
+      "seasonal": 0.444,
+      "last4": 0.508,
+      "model": 0.534,
+      "random": 0.125
+    },
+    {
+      "subset": "victim recorded as male",
+      "k": 50,
+      "seasonal": 0.349,
+      "last4": 0.418,
+      "model": 0.464,
+      "random": 0.062
+    },
+    {
+      "subset": "victim recorded as male",
+      "k": 100,
+      "seasonal": 0.421,
+      "last4": 0.479,
+      "model": 0.52,
+      "random": 0.125
+    },
+    {
+      "subset": "violent offenses",
+      "k": 50,
+      "seasonal": 0.312,
+      "last4": 0.373,
+      "model": 0.425,
+      "random": 0.062
+    },
+    {
+      "subset": "violent offenses",
+      "k": 100,
+      "seasonal": 0.398,
+      "last4": 0.451,
+      "model": 0.499,
+      "random": 0.125
+    }
+  ],
+  "row_counts": {
+    "train": 4040552,
+    "valid": 1338272,
+    "test": 977968
+  },
+  "feature_importance_top": {
+    "mean4": 0.13428,
+    "woy": 0.08704,
+    "light52": 0.07259,
+    "lag104": 0.05851,
+    "lag4": 0.05825,
+    "lag52": 0.05722,
+    "lag1": 0.05307,
+    "mean52": 0.04801,
+    "lag2": 0.04596,
+    "noise4": 0.04531,
+    "light4": 0.03918,
+    "vehicle52": 0.03829
+  }
+}

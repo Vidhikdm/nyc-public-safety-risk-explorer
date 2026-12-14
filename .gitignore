@@ -1,0 +1,17 @@
+data/
+__pycache__/
+*.pyc
+*.part
+*.log
+*.out
+.ipynb_checkpoints/
+docs/QA_PREP_private.md
+notebooks_run1/
+notebooks_split_backup/
+notebooks_src/
+outputs_run1/
+scripts/
+run_all.sh
+run_04_05.sh
+sync_drive.sh
+sync_light.sh
